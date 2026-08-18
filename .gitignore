@@ -1,0 +1,13 @@
+# Godot 4+ specific ignores
+.godot/
+addons/*.tmp
+
+# Synty EULA-licensed content — never commit
+vendor/
+synty_assets/
+
+# OS
+Thumbs.db
+
+
+

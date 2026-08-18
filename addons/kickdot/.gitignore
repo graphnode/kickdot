@@ -1,0 +1,6 @@
+# Generated character mesh cache — derived from EULA-licensed Synty assets;
+# regenerates on rebuild. Ships with the addon so copies stay git-clean.
+cache/
+
+# Downloaded Synty release packages (re-fetchable via Download Tool + Database)
+downloads/
