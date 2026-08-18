@@ -7,6 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Godot-4.7%2B-478cbf?logo=godotengine&logoColor=white" alt="Godot 4.7+">
   <img src="https://img.shields.io/badge/version-0.1.0-orange" alt="Version 0.1.0">
+  <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License">
   <img src="https://img.shields.io/badge/assets-Synty%20Sidekick-d12233" alt="Requires Synty Sidekick content">
 </p>
 
@@ -36,14 +37,16 @@ Kickdot is not on the Asset Library yet. Until then:
 That's the whole install. The setup panel handles the rest: it installs the godot-sqlite
 dependency if needed (asking for an editor restart), fetches the Sidekick base model and
 metadata database from Synty's public release, and imports the `.unitypackage` content
-packs you own. Then press **New Character**, pick a species and a preset, and build.
+packs you own. Then press **New Character** to add a character node to your scene and
+shape it live from the dock - species, parts, sliders, and colors all apply as you
+change them. There is no build step.
 
 Requires **Godot 4.7 or newer**. Synty content is not included - you bring your own (see [Licensing](#licensing)).
 
 > [!TIP]
 > No content packs yet? Synty's
 > [Sidekick Modular Characters Starter Pack](https://syntystore.com/products/sidekick-modular-characters-starter-pack)
-> is free, and it's enough to build complete characters and try everything here.
+> is free, and it's enough to create complete characters and try everything here.
 
 > This repository is the full development project (test scripts, render harnesses). The
 > addon itself is entirely contained in [`addons/kickdot`](addons/kickdot).
@@ -100,7 +103,8 @@ Render tests need a window; drop `--headless` for those.
 
 ## Licensing
 
-The addon code is an original clean-room GDScript implementation.
+The addon code is an original clean-room GDScript implementation, released under the
+[MIT License](LICENSE).
 
 Synty's meshes, textures, and metadata database are **not** included - they are covered by the
 [Synty EULA](https://syntystore.com/pages/end-user-licence-agreement).
