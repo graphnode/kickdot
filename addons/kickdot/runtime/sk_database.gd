@@ -203,8 +203,14 @@ func get_part_presets(species_id: int = -1) -> Array[Dictionary]:
 	return _select("SELECT * FROM sk_part_preset WHERE ptr_species = ? ORDER BY name", [species_id])
 
 
+## Database 1.0.4 stores an empty slot as NULL instead of "None". Both come back as "None":
+## str(null) is "<null>", which would read as a part that is not installed.
 func get_part_preset_rows(preset_id: int) -> Array[Dictionary]:
-	return _select("SELECT * FROM sk_part_preset_row WHERE ptr_part_preset = ?", [preset_id])
+	var rows := _select("SELECT * FROM sk_part_preset_row WHERE ptr_part_preset = ?", [preset_id])
+	for row in rows:
+		if row.get("part_name") == null:
+			row["part_name"] = "None"
+	return rows
 
 
 func get_color_properties(color_group: int = -1) -> Array[Dictionary]:
